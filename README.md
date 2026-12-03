@@ -32,5 +32,5 @@ Informa de actualizaciones disponibles para descarga opcional, con actualizacion
 > Alias para transferencia directa: **`mhymos.bru`**
 
 > ### 💜 Donar por Brubank USD
-> Alias para transferencia directa: **`mhymos.bru,usd`**
+> Alias para transferencia directa: **`mhymos.bru.usd`**
 
