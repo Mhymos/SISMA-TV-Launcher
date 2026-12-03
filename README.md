@@ -34,3 +34,7 @@ Informa de actualizaciones disponibles para descarga opcional, con actualizacion
 > ### 💜 Donar por Brubank USD
 > Alias para transferencia directa: **`mhymos.bru.usd`**
 
+----------------------------------------------------------------------------------------------------------------------------------
+
+Opiniones y oomentarios a entuidea@gmail.com
+
