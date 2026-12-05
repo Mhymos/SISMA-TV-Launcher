@@ -1,6 +1,10 @@
 # SISMA TV Launcher
 
-Launcher liviano y gratuito para televisores y equipos con Android: **Fire TV, Google TV, Android TV y TV Box genéricos**, desde Android 5.0.
+Launcher liviano y gratuito para televisores y equipos con Android: **Fire TV*, Google TV*, Android TV* y TV Box genéricos**, desde Android 5.0.
+IDEAL TV BOX o STICK GENERICOS DE BAJOS RECURSOS. Un laucher fluido y atractivo.
+
+ATENCION!! [Hay dispositivos que bloquean el launcher o tecla HOME, ver el caso particular del dispositivo - Probado como launcher principl en Fire Stick 4k mediante Launcher Manager (Mini V2)]
+
 
 Pensado para el uso hogareño y para el control remoto: una pantalla de inicio limpia con tus aplicaciones, la hora, 
 el clima y el estado de la red, sin publicidad ni servicios de terceros.
@@ -8,8 +12,7 @@ el clima y el estado de la red, sin publicidad ni servicios de terceros.
 ## Qué incluye
 
 - **Inicio** con reloj, fecha, clima y estado de conexión (Wi‑Fi o Ethernet).
-- **Grilla de aplicaciones** que se puede reordenar, con tarjetas con o sin nombre.
-- **Menú por aplicación:** abrir, mover, ocultar y desinstalar.
+- **Grilla de aplicaciones con menu emergente** que se puede reordenar,ocultar, desinstalar con tarjetas con o sin nombre.
 - **Menú lateral** con acceso a ajustes, aplicaciones, clima, salvapantallas y fondos.
 - **Salvapantallas con video** en bucle y fondos de pantalla.
 - **Transferencia de archivos por Wi‑Fi** desde el navegador del celular o la PC.
@@ -19,7 +22,7 @@ el clima y el estado de la red, sin publicidad ni servicios de terceros.
 ## Instalación
 
 1. Descargá el APK desde [Releases](../../releases/latest).
-2. Instalalo en el equipo permitiendo las fuentes desconocidas.
+2. Instalalo en el equipo, a traves de USB, Localsend, ADB u otra app para compartir archivos, permitiendo las fuentes desconocidas.
 3. Elegí SISMA como launcher cuando el sistema lo pregunte.
 
 ## Actualizar
@@ -27,6 +30,7 @@ el clima y el estado de la red, sin publicidad ni servicios de terceros.
 Informa de actualizaciones disponibles para descarga opcional, con actualizacion automatica. 
 
 ## Apoyar el proyecto
+[Si te gusta y e util la app, se agradece el apoyo para seguir mejorando y resolviendo situaciones de otros modelos]
 
 > ### 💜 Donar por Brubank ARS
 > Alias para transferencia directa: **`mhymos.bru`**
