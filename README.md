@@ -40,5 +40,10 @@ Informa de actualizaciones disponibles para descarga opcional, con actualizacion
 
 ----------------------------------------------------------------------------------------------------------------------------------
 
+
+<img width="791" height="445" alt="Captura de pantalla 2026-12-05 011954" src="https://github.com/user-attachments/assets/844b2355-232e-44e6-9894-f08d41e97c98" />
+<img width="798" height="449" alt="Captura de pantalla 2026-12-05 012014" src="https://github.com/user-attachments/assets/8f78ebc3-6192-4c34-a3f7-d160eeb00baf" />
+
+
 Opiniones y oomentarios a entuidea@gmail.com
 
