@@ -3,6 +3,8 @@
 Launcher liviano y gratuito para televisores y equipos con Android: **Fire TV*, Google TV*, Android TV* y TV Box genéricos**, desde Android 5.0.
 IDEAL TV BOX o STICK GENERICOS DE BAJOS RECURSOS. Un laucher fluido y atractivo.
 
+IDEAL TV BOX POR LO SENCILLO Y LIGERO. 
+
 ATENCION!! [Hay dispositivos que bloquean el launcher o tecla HOME, ver el caso particular del dispositivo - Probado como launcher principl en Fire Stick 4k mediante Launcher Manager (Mini V2)]
 
 
